@@ -1,0 +1,7 @@
+{
+  "name": "Fennicy",
+  "description": "Fennicy — AI Consultancy, Automation & Custom AI Systems. Designing and deploying intelligent AI workflows, autonomous agents, and enterprise AI software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
